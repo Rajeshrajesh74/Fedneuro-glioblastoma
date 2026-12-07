@@ -1,0 +1,15 @@
+.idea/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.pth
+*.pt
+*.ckpt
+*.nii
+*.nii.gz
+*.zip
+data/
+checkpoints/
+results/

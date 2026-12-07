@@ -1,0 +1,7 @@
+torch>=2.1
+numpy
+scipy
+# real data only:
+nibabel
+pandas
+# optional (true N4 bias correction): SimpleITK

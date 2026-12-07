@@ -1,0 +1,22 @@
+
+.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# MRI datasets
+*.nii
+*.nii.gz
+*.zip
+
+# Local data and experiment outputs
+data/
+checkpoints/
+results/
